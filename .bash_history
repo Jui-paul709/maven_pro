@@ -371,3 +371,5 @@ docker build -t my_maven_project .
 ssh -i "docker.pem" ubuntu@ec2-35-154-178-147.ap-south-1.compute.amazonaws.com
 clear
 ssh -i "docker.pem" ubuntu@ec2-35-154-178-147.ap-south-1.compute.amazonaws.com
+clear
+sudo vi Dockerfile
